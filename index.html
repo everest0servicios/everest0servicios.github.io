@@ -63,13 +63,9 @@
         </a>
       </div>
 
-      <button class="hero-video video-trigger" type="button" aria-label="Reproducir video de presentación">
-        <div class="video-cover-content">
-          <span class="play-button">▶</span>
-          <strong>Video de presentación</strong>
-          <small>Conocé cómo trabajamos</small>
-        </div>
-      </button>
+      <div class="hero-video hero-photo" role="img" aria-label="Técnico de Everest haciendo mantenimiento de aires acondicionados en un colegio">
+        <span class="hero-photo-tag">Mantenimiento en colegio</span>
+      </div>
     </section>
 
     <section class="mini-proof">
@@ -367,49 +363,6 @@
   </main>
 
 
-
-  <div class="video-modal" id="videoModal" aria-hidden="true">
-    <button class="video-modal-close" type="button" aria-label="Cerrar video">×</button>
-    <div class="video-modal-inner">
-      <video id="everestVideo" controls playsinline preload="metadata">
-        <source src="assets/presentacion-everest.mp4" type="video/mp4">
-        Tu navegador no puede reproducir este video.
-      </video>
-    </div>
-  </div>
-
-  <script>
-    const videoModal = document.getElementById("videoModal");
-    const videoTrigger = document.querySelector(".video-trigger");
-    const videoClose = document.querySelector(".video-modal-close");
-    const everestVideo = document.getElementById("everestVideo");
-
-    function openVideoModal() {
-      videoModal.classList.add("is-open");
-      videoModal.setAttribute("aria-hidden", "false");
-      document.body.classList.add("no-scroll");
-      everestVideo.currentTime = 0;
-      everestVideo.play().catch(() => {});
-    }
-
-    function closeVideoModal() {
-      videoModal.classList.remove("is-open");
-      videoModal.setAttribute("aria-hidden", "true");
-      everestVideo.pause();
-      document.body.classList.remove("no-scroll");
-    }
-
-    if (videoTrigger) videoTrigger.addEventListener("click", openVideoModal);
-    if (videoClose) videoClose.addEventListener("click", closeVideoModal);
-
-    videoModal.addEventListener("click", function(event) {
-      if (event.target === videoModal) closeVideoModal();
-    });
-
-    document.addEventListener("keydown", function(event) {
-      if (event.key === "Escape" && videoModal.classList.contains("is-open")) closeVideoModal();
-    });
-  </script>
 
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <button class="lightbox-close" type="button" aria-label="Cerrar galería">×</button>

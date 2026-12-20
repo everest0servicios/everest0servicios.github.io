@@ -866,3 +866,22 @@ footer span, footer a{
 .empresas-grid p{margin:0;color:var(--muted)}
 @media(max-width:920px){.empresas-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.empresas-grid{grid-template-columns:1fr}}
+
+/* V5: foto en lugar del video de presentacion */
+.hero-video.hero-photo{
+  background:url("assets/hero-colegio.jpg");
+  background-size:cover;
+  background-position:center 42%;
+  position:relative;
+  align-items:flex-end;
+  justify-content:flex-start;
+}
+.hero-photo-tag{
+  margin:18px;
+  background:rgba(7,27,51,.78);
+  color:#fff;
+  font-weight:800;
+  font-size:15px;
+  padding:8px 14px;
+  border-radius:999px;
+}
