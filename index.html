@@ -30,14 +30,31 @@
   </div>
 
   <header class="header">
-    <a class="brand" href="#">
+    <a class="brand" href="index.html">
       <img src="assets/logo-montana.png" alt="" class="brand-mark">
       <span class="brand-text"><b>EVEREST</b><small>Refrigeración y Electricidad</small></span>
     </a>
 
-    <a class="btn btn-outline" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20consultar%20por%20un%20aire%20acondicionado." target="_blank" rel="noopener">
-      WhatsApp
-    </a>
+    <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" aria-label="Menú principal">
+      <a href="index.html" class="is-active">Inicio</a>
+      <div class="nav-drop">
+        <button class="nav-drop-btn" type="button" aria-expanded="false">Servicios <span aria-hidden="true">▾</span></button>
+        <div class="nav-drop-menu">
+          <a href="limpieza.html">Limpieza y mantenimiento</a>
+          <a href="instalacion.html">Instalación</a>
+          <a href="reparacion.html">Carga de gas y reparación</a>
+          <a href="electricidad.html">Electricidad</a>
+          <a href="empresas.html">Empresas e instituciones</a>
+        </div>
+      </div>
+      <a href="trabajos.html">Trabajos</a>
+      <a href="contacto.html">Contacto</a>
+      <a class="btn btn-outline nav-wa" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20consultar%20por%20un%20aire%20acondicionado." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
   </header>
 
   <main>
@@ -190,6 +207,7 @@
         </button>
 
     </div>
+    <div class="center mt"><a class="btn btn-secondary" href="trabajos.html">Ver todos los trabajos</a></div>
 </section>
 
     <section class="section faq" id="faq">
@@ -263,50 +281,73 @@
     </section>
 
     <section class="section" id="servicios">
-      <p class="eyebrow">Servicios principales</p>
-      <h2>Soluciones para tu aire acondicionado</h2>
+      <p class="eyebrow">Servicios</p>
+      <h2>Todo para su aire acondicionado</h2>
 
-      <div class="service-grid">
+      <div class="service-grid five">
         <article class="service-card featured">
-          <h3>Instalación de aire acondicionado</h3>
-          <p>Instalación profesional de equipos split y piso techo, con vacío reglamentario, prueba de funcionamiento y puesta en marcha.</p>
+          <h3>Limpieza y mantenimiento</h3>
+          <p>Limpieza profunda con hidrolavado, desinfección y control de funcionamiento.</p>
           <ul>
-            <li>Equipos residenciales y comerciales</li>
-            <li>Monofásicos y trifásicos</li>
-            <li>Asesoramiento de ubicación</li>
-            <li>Instalación eléctrica asociada si hace falta</li>
+            <li>Unidad interior y exterior</li>
+            <li>Hidrolavado del evaporador</li>
+            <li>Control eléctrico</li>
+            <li>Garantía escrita</li>
           </ul>
-          <a class="btn btn-primary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20presupuestar%20una%20instalaci%C3%B3n%20de%20aire%20acondicionado." target="_blank" rel="noopener">
-            Presupuestar instalación
-          </a>
+          <a class="more" href="limpieza.html">Ver más sobre limpieza y mantenimiento →</a>
+          <a class="btn btn-primary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20consultar%20por%20limpieza%20de%20aire%20acondicionado." target="_blank" rel="noopener">Consultar limpieza</a>
         </article>
 
         <article class="service-card featured">
-          <h3>Limpieza y mantenimiento</h3>
-          <p>Limpieza profunda, desinfección, control eléctrico y verificación del rendimiento del equipo.</p>
+          <h3>Instalación</h3>
+          <p>Equipos split y piso techo, con vacío, prueba y puesta en marcha.</p>
           <ul>
-            <li>Limpieza de unidad interior</li>
-            <li>Lavado de filtros y evaporador</li>
-            <li>Control de consumo</li>
-            <li>Revisión general del funcionamiento</li>
+            <li>Residenciales y comerciales</li>
+            <li>Monofásicos y trifásicos</li>
+            <li>Asesoramiento de ubicación</li>
+            <li>Desinstalación y reubicación</li>
           </ul>
-          <a class="btn btn-primary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20consultar%20por%20limpieza%20de%20aire%20acondicionado." target="_blank" rel="noopener">
-            Consultar limpieza
-          </a>
+          <a class="more" href="instalacion.html">Ver más sobre instalación →</a>
+          <a class="btn btn-primary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20presupuestar%20una%20instalaci%C3%B3n%20de%20aire%20acondicionado." target="_blank" rel="noopener">Presupuestar instalación</a>
         </article>
 
         <article class="service-card">
-          <h3>Reparación y diagnóstico</h3>
-          <p>Diagnóstico de fallas, problemas eléctricos, fugas, carga de refrigerante y reemplazo de componentes.</p>
+          <h3>Carga de gas y reparación</h3>
+          <p>Diagnóstico de fallas, detección de fugas y cambio de componentes.</p>
           <ul>
-            <li>Capacitores, motores y plaquetas</li>
+            <li>Equipos que no enfrían</li>
             <li>Detección de fugas</li>
-            <li>Carga de refrigerante</li>
-            <li>Fallas eléctricas</li>
+            <li>Carga de gas</li>
+            <li>Capacitores, motores y plaquetas</li>
           </ul>
-          <a class="btn btn-secondary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20necesito%20reparar%20o%20diagnosticar%20un%20aire%20acondicionado." target="_blank" rel="noopener">
-            Consultar reparación
-          </a>
+          <a class="more" href="reparacion.html">Ver más sobre carga de gas y reparación →</a>
+          <a class="btn btn-secondary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20necesito%20reparar%20o%20diagnosticar%20un%20aire%20acondicionado." target="_blank" rel="noopener">Consultar reparación</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Electricidad</h3>
+          <p>Circuitos dedicados, tableros, protecciones y puesta a tierra.</p>
+          <ul>
+            <li>Circuito para aire acondicionado</li>
+            <li>Térmicas y disyuntores</li>
+            <li>Puesta a tierra</li>
+            <li>Técnico matriculado</li>
+          </ul>
+          <a class="more" href="electricidad.html">Ver más sobre electricidad →</a>
+          <a class="btn btn-secondary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20consultar%20por%20un%20trabajo%20de%20electricidad." target="_blank" rel="noopener">Consultar electricidad</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Empresas e instituciones</h3>
+          <p>Mantenimiento de todos los equipos del lugar en una visita programada.</p>
+          <ul>
+            <li>Colegios y consultorios</li>
+            <li>Abono anual</li>
+            <li>Informe por equipo</li>
+            <li>Factura C</li>
+          </ul>
+          <a class="more" href="empresas.html">Ver más sobre empresas e instituciones →</a>
+          <a class="btn btn-secondary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20consultar%20por%20mantenimiento%20de%20aires%20para%20mi%20instituci%C3%B3n%20o%20empresa." target="_blank" rel="noopener">Pedir presupuesto</a>
         </article>
       </div>
     </section>
@@ -323,6 +364,7 @@
         <article><h3>Respaldo</h3><p>Factura C, garantía escrita y técnico matriculado. Equipo uniformado que protege el lugar de trabajo.</p></article>
       </div>
       <a class="btn btn-primary" href="https://wa.me/541125322825?text=Hola%20Everest%2C%20quiero%20consultar%20por%20mantenimiento%20de%20aires%20para%20mi%20instituci%C3%B3n%20o%20empresa." target="_blank" rel="noopener">Pedir presupuesto para mi institución</a>
+      <a class="btn btn-outline" href="empresas.html">Ver cómo trabajamos con empresas</a>
     </section>
 
     <section class="banner">
@@ -477,10 +519,20 @@
     </div>
 
     <div class="footer-links">
+      <a href="limpieza.html">Limpieza</a>
+      <a href="instalacion.html">Instalación</a>
+      <a href="reparacion.html">Carga de gas y reparación</a>
+      <a href="electricidad.html">Electricidad</a>
+      <a href="empresas.html">Empresas e instituciones</a>
+    </div>
+
+    <div class="footer-links">
       <a href="https://maps.app.goo.gl/jRdp2bAgm6GgYNeHA" target="_blank" rel="noopener">Google Maps</a>
       <a href="https://www.instagram.com/everest_servicios/?hl=es" target="_blank" rel="noopener">Instagram</a>
       <a href="https://wa.me/541125322825" target="_blank" rel="noopener">WhatsApp</a>
     </div>
   </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>
