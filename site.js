@@ -53,3 +53,21 @@
     if (e.key === "ArrowLeft") prev();
   });
 })();
+
+// Reels: se reproducen solos (sin sonido) cuando aparecen en pantalla; tocar pausa o sigue
+(function () {
+  var vids = document.querySelectorAll("video[data-auto]");
+  if (!vids.length) return;
+  vids.forEach(function (v) {
+    v.addEventListener("click", function () { v.paused ? v.play() : v.pause(); });
+  });
+  if (!("IntersectionObserver" in window)) { vids.forEach(function (v) { v.preload = "auto"; v.play(); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else v.pause();
+    });
+  }, { threshold: 0.4 });
+  vids.forEach(function (v) { io.observe(v); });
+})();

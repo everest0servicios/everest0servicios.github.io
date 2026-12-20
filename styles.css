@@ -954,3 +954,10 @@ footer span, footer a{
 .service-card .more{display:inline-block;margin:0 0 14px;font-weight:800;color:var(--blue);text-decoration:none}
 .service-card .more:hover{text-decoration:underline}
 @media(max-width:920px){.service-grid.five{grid-template-columns:1fr}}
+
+/* V7: reels en video */
+.reel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,270px));justify-content:center;gap:18px;margin-top:20px}
+.reel{margin:0;text-align:center}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;box-shadow:var(--shadow);background:#0b1b33;display:block;cursor:pointer}
+.reel figcaption{font-weight:800;margin-top:10px}
+@media (max-width:560px){.reel-grid{grid-template-columns:repeat(2,1fr);gap:10px}.reel video{border-radius:14px}.reel figcaption{font-size:.9rem}}
