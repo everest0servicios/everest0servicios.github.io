@@ -71,3 +71,18 @@
   }, { threshold: 0.4 });
   vids.forEach(function (v) { io.observe(v); });
 })();
+
+// Medicion: cada clic a WhatsApp se registra en Google Analytics como "whatsapp_click"
+(function () {
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"], a[href*="wa.link"]');
+    if (!a || typeof window.gtag !== "function") return;
+    var lugar = a.closest("header") ? "menu" : a.closest("footer") ? "pie" : a.classList.contains("float-wa") ? "boton_flotante" : "contenido";
+    window.gtag("event", "whatsapp_click", {
+      pagina: location.pathname.replace("/", "") || "inicio",
+      ubicacion: lugar,
+      texto: (a.textContent || "").trim().slice(0, 60),
+      transport_type: "beacon"
+    });
+  }, true);
+})();
