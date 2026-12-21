@@ -961,3 +961,21 @@ footer span, footer a{
 .reel video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;box-shadow:var(--shadow);background:#0b1b33;display:block;cursor:pointer}
 .reel figcaption{font-weight:800;margin-top:10px}
 @media (max-width:560px){.reel-grid{grid-template-columns:repeat(2,1fr);gap:10px}.reel video{border-radius:14px}.reel figcaption{font-size:.9rem}}
+
+/* V8: videos que se abren en grande */
+.reel-open{position:relative}
+.reel-icon{position:absolute;left:50%;top:34%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(7,27,51,.62);border:2px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s,transform .15s;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.reel-icon svg{width:28px;height:28px;fill:#fff;margin-left:4px}
+.reel-open:hover .reel-icon{background:rgba(15,95,159,.9);transform:translate(-50%,-50%) scale(1.08)}
+.vexp-wrap{position:relative}
+.vexp-btn{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:12px;background:rgba(7,27,51,.7);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:2}
+.vexp-btn svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.vexp-btn:hover{background:rgba(7,27,51,.92)}
+.vbox{position:fixed;inset:0;z-index:400;background:rgba(2,10,20,.92);display:none;align-items:center;justify-content:center;padding:64px 16px 20px}
+.vbox.is-open{display:flex}
+.vbox-inner{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.vbox-inner video{display:block;max-width:100%;max-height:calc(100vh - 130px);max-height:calc(100dvh - 130px);width:auto;height:auto;border-radius:16px;background:#000;box-shadow:0 24px 70px rgba(0,0,0,.5)}
+.vbox-caption{color:#fff;font-weight:800;font-size:17px;margin:12px 0 0;text-align:center}
+.vbox-caption:empty{display:none}
+.vbox-close{position:absolute;top:12px;right:14px;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:var(--navy);font-size:32px;line-height:1;cursor:pointer;z-index:2}
+@media (max-width:560px){.reel-icon{width:52px;height:52px}.reel-icon svg{width:22px;height:22px}.vbox{padding:62px 8px 12px}.vbox-inner video{border-radius:10px}}
