@@ -990,3 +990,9 @@ footer span, footer a{
 .responsable{display:grid;grid-template-columns:minmax(240px,360px) 1fr;gap:48px;align-items:center}
 .responsable-foto{aspect-ratio:4/5;width:100%;height:auto;border:1px solid var(--border);border-radius:26px;object-fit:cover;box-shadow:var(--shadow)}
 @media(max-width:920px){.caso,.responsable{grid-template-columns:1fr;gap:26px}.caso .reel,.responsable-foto{max-width:320px;margin:0 auto}}
+
+/* Inicio: galería con más fotos */
+#trabajos .video-card{grid-column:span 2}
+#trabajos .photo-card img,#trabajos .video-card video{height:300px}
+#trabajos .photo-card{display:flex;flex-direction:column}#trabajos .photo-card img{object-position:center 28%;flex:none}
+@media(max-width:920px){#trabajos .gallery{grid-template-columns:1fr 1fr;gap:12px}#trabajos .photo-card img{height:210px}#trabajos .photo-card h3{font-size:15px;padding:12px 12px 14px}}
