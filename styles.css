@@ -979,3 +979,14 @@ footer span, footer a{
 .vbox-caption:empty{display:none}
 .vbox-close{position:absolute;top:12px;right:14px;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:var(--navy);font-size:32px;line-height:1;cursor:pointer;z-index:2}
 @media (max-width:560px){.reel-icon{width:52px;height:52px}.reel-icon svg{width:22px;height:22px}.vbox{padding:62px 8px 12px}.vbox-inner video{border-radius:10px}}
+
+.caso{display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:48px;align-items:center}
+.caso .reel{margin:0;width:100%}
+.caso-pasos{display:grid;gap:18px;margin:22px 0}
+.caso-pasos>div{border-left:4px solid var(--blue);padding-left:18px}
+.caso-pasos h3{margin:0 0 4px;font-size:20px}
+.caso-pasos p{margin:0;color:var(--muted);font-size:18px}
+.caso-pie{margin:0;color:var(--muted);font-size:15px}
+.responsable{display:grid;grid-template-columns:minmax(240px,360px) 1fr;gap:48px;align-items:center}
+.responsable-foto{aspect-ratio:4/5;width:100%;height:auto;border:1px solid var(--border);border-radius:26px;object-fit:cover;box-shadow:var(--shadow)}
+@media(max-width:920px){.caso,.responsable{grid-template-columns:1fr;gap:26px}.caso .reel,.responsable-foto{max-width:320px;margin:0 auto}}
