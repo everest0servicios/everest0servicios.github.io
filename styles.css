@@ -996,3 +996,27 @@ footer span, footer a{
 #trabajos .photo-card img,#trabajos .video-card video{height:300px}
 #trabajos .photo-card{display:flex;flex-direction:column}#trabajos .photo-card img{object-position:center 28%;flex:none}
 @media(max-width:920px){#trabajos .gallery{grid-template-columns:1fr 1fr;gap:12px}#trabajos .photo-card img{height:210px}#trabajos .photo-card h3{font-size:15px;padding:12px 12px 14px}}
+
+/* por que hacer el mantenimiento */
+.porque-intro,.porque-cierre{font-size:19px;color:var(--muted);max-width:820px}
+.porque-cierre b{color:var(--navy)}
+.porque-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0 8px}
+.porque-fotos figure{margin:0}
+.porque-fotos img{width:100%;height:270px;object-fit:cover;border-radius:16px;display:block}
+.porque-fotos figcaption{font-weight:600;margin-top:8px}
+.porque-fotos figure:nth-child(2) img{object-position:50% 85%}
+.porque-nota{font-size:15px;color:var(--muted);margin:0 0 26px}
+.porque-sub{font-size:26px;margin:34px 0 14px}
+.porque-casos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:24px}
+.porque-casos article{background:var(--ice);border-left:4px solid var(--blue);border-radius:10px;padding:20px 22px}
+.porque-casos h4{font-size:20px;margin:0 0 6px}
+.porque-casos p{margin:0;color:var(--muted);font-size:17px}
+@media(max-width:760px){.porque-fotos{gap:8px}.porque-fotos img{height:150px;border-radius:12px}.porque-fotos figcaption{font-size:13px;line-height:1.3}.porque-casos{grid-template-columns:1fr}}
+
+/* equipo */
+.equipo-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:820px;margin:26px auto 0}
+.equipo-grid h3{font-size:26px;margin:18px 0 2px}
+.equipo-grid p{margin:0 0 8px;color:var(--muted)}
+.equipo-grid .equipo-rol{color:var(--blue);font-weight:700}
+.equipo-grid .equipo-dato{color:var(--navy);font-weight:600}
+@media(max-width:560px){.equipo-grid{gap:16px}.equipo-grid h3{font-size:20px}.equipo-grid p{font-size:15px}}
