@@ -1020,3 +1020,15 @@ footer span, footer a{
 .equipo-grid .equipo-rol{color:var(--blue);font-weight:700}
 .equipo-grid .equipo-dato{color:var(--navy);font-weight:600}
 @media(max-width:560px){.equipo-grid{gap:16px}.equipo-grid h3{font-size:20px}.equipo-grid p{font-size:15px}}
+
+/* Todo queda por escrito */
+.escrito-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px;max-width:1120px}
+.doc-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding:24px;border:1px solid var(--border);border-radius:24px;background:white;box-shadow:var(--shadow);font:inherit;color:inherit;text-align:left;cursor:pointer}
+.doc-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.doc-hoja img{display:block;width:100%;border:1px solid var(--border);box-shadow:0 8px 22px rgba(7,27,51,.14)}
+.doc-txt{display:flex;flex-direction:column;gap:10px}
+.doc-txt strong{font-size:24px;line-height:1.15}
+.doc-txt span{color:var(--muted);font-size:17px}
+.doc-txt em{font-style:normal;font-weight:850;color:var(--blue)}
+@media(max-width:920px){.escrito-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.doc-card{padding:16px;gap:16px}.doc-txt strong{font-size:20px}.doc-txt span{font-size:15px}}
